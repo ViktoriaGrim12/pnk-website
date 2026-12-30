@@ -3,7 +3,7 @@
 define('DB_HOST', 'fdb1032.awardspace.net');
 define('DB_NAME', '4714374_moreinfopnk');
 define('DB_USER', '4714374_moreinfopnk');
-define('DB_PASS', 'EG4-apU-5vH-NPg');
+define('DB_PASS', 'your_db_password');
 define('DB_CHARSET', 'utf8mb4');
 
 // Подключение к базе данных
